@@ -555,6 +555,7 @@ fn parse_stock_directory(input: &[u8]) -> IResult<&[u8], StockDirectory> {
         map(char('A'), |_| MarketCategory::NyseMkt),
         map(char('P'), |_| MarketCategory::NyseArca),
         map(char('Z'), |_| MarketCategory::BatsZExchange),
+        map(char('M'), |_| MarketCategory::NyseTexas),
         map(char('V'), |_| MarketCategory::InvestorsExchange),
         map(char(' '), |_| MarketCategory::Unavailable),
     ))(input)?;

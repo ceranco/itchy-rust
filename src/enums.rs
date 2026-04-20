@@ -21,6 +21,7 @@ pub enum MarketCategory {
     NyseMkt,
     NyseArca,
     BatsZExchange,
+    NyseTexas,
     InvestorsExchange,
     Unavailable,
 }
